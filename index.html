@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Quiz</title>
+</head>
+<body>
+
+    <h1>Basic HTML Quiz</h1>
+    <p>Please answer the following questions to the best of your ability.</p>
+
+    <form action="/submit-quiz" method="post" enctype="multipart/form-data">
+
+        <!-- Question 1: Select (Dropdown) -->
+        <fieldset>
+            <legend>Question 1: What does HTML stand for?</legend>
+            <label for="q1-answer">Your Answer:</label>
+            <select id="q1-answer" name="html_meaning" required>
+                <option value="">-- Choose an option --</option>
+                <option value="hyper_text_markup_language">Hyper Text Markup Language</option>
+                <option value="high_tech_modern_language">High Tech Modern Language</option>
+                <option value="home_tool_management_language">Home Tool Management Language</option>
+                <option value="hyperlink_and_text_markup_language">Hyperlink and Text Markup Language</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Question 2: Radio Buttons -->
+        <fieldset>
+            <legend>Question 2: Which is the correct tag for the largest heading?</legend>
+            <input type="radio" id="h1_radio" name="heading_tag" value="h1" required>
+            <label for="h1_radio">&lt;h1&gt;</label><br>
+            
+            <input type="radio" id="h6_radio" name="heading_tag" value="h6">
+            <label for="h6_radio">&lt;h6&gt;</label><br>
+
+            <input type="radio" id="head_radio" name="heading_tag" value="head">
+            <label for="head_radio">&lt;head&gt;</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Question 3: Checkboxes -->
+        <fieldset>
+            <legend>Question 3: Which of the following are HTML block-level elements? (Select all that apply)</legend>
+            <input type="checkbox" id="div_checkbox" name="block_elements" value="div">
+            <label for="div_checkbox">&lt;div&gt;</label><br>
+
+            <input type="checkbox" id="span_checkbox" name="block_elements" value="span">
+            <label for="span_checkbox">&lt;span&gt;</label><br>
+
+            <input type="checkbox" id="p_checkbox" name="block_elements" value="p">
+            <label for="p_checkbox">&lt;p&gt;</label><br>
+
+            <input type="checkbox" id="a_checkbox" name="block_elements" value="a">
+            <label for="a_checkbox">&lt;a&gt;</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Question 4: File Input -->
+        <fieldset>
+            <legend>Question 4: Upload a screenshot of your code editor showing your HTML document.</legend>
+            <input type="file" id="code_screenshot" name="code_screenshot" accept="image/*" required>
+        </fieldset>
+
+        <br>
+        
+        <input type="submit" value="Submit Quiz">
+
+    </form>
+
+</body>
+</html>
